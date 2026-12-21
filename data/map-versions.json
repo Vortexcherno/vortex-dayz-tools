@@ -1,0 +1,1933 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-12-21T19:00:00Z",
+ "lastSuccessfulCheck": "2026-12-21T19:00:00Z",
+ "maps": {
+  "chernarusplus": {
+   "status": "verified",
+   "current": {
+    "commit": "c20a6ac521ced0e8be437a66a468c59e707a5778",
+    "commitDate": "2026-11-30",
+    "files": [
+     {
+      "path": "dayzOffline.chernarusplus/cfglimitsdefinition.xml",
+      "sha256": "07f4dedfb53e97b6150eb2374c539604b5800b8ec4c4ae243e26419aa77d4d26"
+     },
+     {
+      "path": "dayzOffline.chernarusplus/cfglimitsdefinitionuser.xml",
+      "sha256": "09a7c7d1b355c1bae72dda75d13db5d718af3508ce9797ec0c55b6cb41a9d9f8"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 8,
+     "tags": 3,
+     "usages": 17,
+     "values": 5,
+     "userUsages": 2,
+     "userValues": 6
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null,
+    "definitions": {
+     "categories": [
+      "tools",
+      "containers",
+      "clothes",
+      "lootdispatch",
+      "food",
+      "weapons",
+      "books",
+      "explosives"
+     ],
+     "tags": [
+      "floor",
+      "shelves",
+      "ground"
+     ],
+     "usages": [
+      "Military",
+      "Police",
+      "Medic",
+      "Firefighter",
+      "Industrial",
+      "Farm",
+      "Coast",
+      "Town",
+      "Village",
+      "Hunting",
+      "Office",
+      "School",
+      "Prison",
+      "Lunapark",
+      "SeasonalEvent",
+      "ContaminatedArea",
+      "Historical"
+     ],
+     "values": [
+      "Tier1",
+      "Tier2",
+      "Tier3",
+      "Tier4",
+      "Unique"
+     ],
+     "userUsages": [
+      {
+       "name": "TownVillage",
+       "members": [
+        "Town",
+        "Village"
+       ]
+      },
+      {
+       "name": "TownVillageOfficeSchool",
+       "members": [
+        "Town",
+        "Village",
+        "Office",
+        "School"
+       ]
+      }
+     ],
+     "userValues": [
+      {
+       "name": "Tier12",
+       "members": [
+        "Tier1",
+        "Tier2"
+       ]
+      },
+      {
+       "name": "Tier23",
+       "members": [
+        "Tier2",
+        "Tier3"
+       ]
+      },
+      {
+       "name": "Tier34",
+       "members": [
+        "Tier3",
+        "Tier4"
+       ]
+      },
+      {
+       "name": "Tier123",
+       "members": [
+        "Tier1",
+        "Tier2",
+        "Tier3"
+       ]
+      },
+      {
+       "name": "Tier234",
+       "members": [
+        "Tier2",
+        "Tier3",
+        "Tier4"
+       ]
+      },
+      {
+       "name": "Tier1234",
+       "members": [
+        "Tier1",
+        "Tier2",
+        "Tier3",
+        "Tier4"
+       ]
+      }
+     ]
+    }
+   },
+   "latestSeen": {
+    "commit": "c20a6ac521ced0e8be437a66a468c59e707a5778",
+    "commitDate": "2026-11-30",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "enoch": {
+   "status": "verified",
+   "current": {
+    "commit": "85059c84eb777b31c2ac6883356f4304507a96b1",
+    "commitDate": "2026-11-30",
+    "files": [
+     {
+      "path": "dayzOffline.enoch/cfglimitsdefinition.xml",
+      "sha256": "be989a40c63793bfa169e5f2b8ab1bd5dce345e48abc73ba6f5b751b324d0b88"
+     },
+     {
+      "path": "dayzOffline.enoch/cfglimitsdefinitionuser.xml",
+      "sha256": "961e38a4d028c17ebc49fe8a21b56a632f4b90f5b282b253ed62083ecf362e0a"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 8,
+     "tags": 3,
+     "usages": 18,
+     "values": 4,
+     "userUsages": 2,
+     "userValues": 3
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null,
+    "definitions": {
+     "categories": [
+      "tools",
+      "containers",
+      "clothes",
+      "lootdispatch",
+      "food",
+      "weapons",
+      "books",
+      "explosives"
+     ],
+     "tags": [
+      "floor",
+      "shelves",
+      "ground"
+     ],
+     "usages": [
+      "Military",
+      "Police",
+      "Medic",
+      "Firefighter",
+      "Industrial",
+      "Farm",
+      "Coast",
+      "Town",
+      "Village",
+      "Hunting",
+      "Office",
+      "School",
+      "Prison",
+      "SeasonalEvent",
+      "ContaminatedArea",
+      "Special",
+      "Lunapark",
+      "Underground"
+     ],
+     "values": [
+      "Tier1",
+      "Tier2",
+      "Tier3",
+      "Unique"
+     ],
+     "userUsages": [
+      {
+       "name": "TownVillage",
+       "members": [
+        "Town",
+        "Village"
+       ]
+      },
+      {
+       "name": "TownVillageOfficeSchool",
+       "members": [
+        "Town",
+        "Village",
+        "Office",
+        "School"
+       ]
+      }
+     ],
+     "userValues": [
+      {
+       "name": "Tier12",
+       "members": [
+        "Tier1",
+        "Tier2"
+       ]
+      },
+      {
+       "name": "Tier23",
+       "members": [
+        "Tier2",
+        "Tier3"
+       ]
+      },
+      {
+       "name": "Tier123",
+       "members": [
+        "Tier1",
+        "Tier2",
+        "Tier3"
+       ]
+      }
+     ]
+    }
+   },
+   "latestSeen": {
+    "commit": "85059c84eb777b31c2ac6883356f4304507a96b1",
+    "commitDate": "2026-11-30",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "sakhal": {
+   "status": "verified",
+   "current": {
+    "commit": "3b8ead0bcc56687650a52f06f191a1326fda7cc1",
+    "commitDate": "2026-11-30",
+    "files": [
+     {
+      "path": "dayzOffline.sakhal/cfglimitsdefinition.xml",
+      "sha256": "bf8808dc863fabf3155801fa2a9a1c875cc025d04ece6ef17fdc91bae8df8e7c"
+     },
+     {
+      "path": "dayzOffline.sakhal/cfglimitsdefinitionuser.xml",
+      "sha256": "e73db454e8e9fac27f57343165df0816cb5637e886e7b22c785142476fc6e423"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 8,
+     "tags": 3,
+     "usages": 18,
+     "values": 5,
+     "userUsages": 2,
+     "userValues": 6
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null,
+    "definitions": {
+     "categories": [
+      "tools",
+      "containers",
+      "clothes",
+      "lootdispatch",
+      "food",
+      "weapons",
+      "books",
+      "explosives"
+     ],
+     "tags": [
+      "floor",
+      "shelves",
+      "ground"
+     ],
+     "usages": [
+      "Military",
+      "Police",
+      "Medic",
+      "Firefighter",
+      "Industrial",
+      "Farm",
+      "Coast",
+      "Town",
+      "Village",
+      "Hunting",
+      "Office",
+      "School",
+      "Prison",
+      "SeasonalEvent",
+      "ContaminatedArea",
+      "Special",
+      "Lunapark",
+      "Underground"
+     ],
+     "values": [
+      "Tier1",
+      "Tier2",
+      "Tier3",
+      "Tier4",
+      "Unique"
+     ],
+     "userUsages": [
+      {
+       "name": "TownVillage",
+       "members": [
+        "Town",
+        "Village"
+       ]
+      },
+      {
+       "name": "TownVillageOfficeSchool",
+       "members": [
+        "Town",
+        "Village",
+        "Office",
+        "School"
+       ]
+      }
+     ],
+     "userValues": [
+      {
+       "name": "Tier12",
+       "members": [
+        "Tier1",
+        "Tier2"
+       ]
+      },
+      {
+       "name": "Tier23",
+       "members": [
+        "Tier2",
+        "Tier3"
+       ]
+      },
+      {
+       "name": "Tier34",
+       "members": [
+        "Tier3",
+        "Tier4"
+       ]
+      },
+      {
+       "name": "Tier123",
+       "members": [
+        "Tier1",
+        "Tier2",
+        "Tier3"
+       ]
+      },
+      {
+       "name": "Tier234",
+       "members": [
+        "Tier2",
+        "Tier3",
+        "Tier4"
+       ]
+      },
+      {
+       "name": "Tier1234",
+       "members": [
+        "Tier1",
+        "Tier2",
+        "Tier3",
+        "Tier4"
+       ]
+      }
+     ]
+    }
+   },
+   "latestSeen": {
+    "commit": "3b8ead0bcc56687650a52f06f191a1326fda7cc1",
+    "commitDate": "2026-11-30",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "nasdara": {
+   "status": "verified",
+   "current": {
+    "commit": "69c98ce6d86f05aa1c19484007e450b0a4718957",
+    "commitDate": "2026-11-30",
+    "files": [
+     {
+      "path": "dayzOffline.nasdara/cfglimitsdefinition.xml",
+      "sha256": "bf7a66a46c52b95f2de0a5767134c3bb60e9a9ff3e8fcfbfbc9377b5eecf6429"
+     },
+     {
+      "path": "dayzOffline.nasdara/cfglimitsdefinitionuser.xml",
+      "sha256": "6c9a20fe2876b6d491dbba6089c43b9d4458a93164f2484898d778b8926a2e70"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 8,
+     "tags": 3,
+     "usages": 19,
+     "values": 5,
+     "userUsages": 2,
+     "userValues": 3
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null,
+    "definitions": {
+     "categories": [
+      "tools",
+      "containers",
+      "clothes",
+      "lootdispatch",
+      "food",
+      "weapons",
+      "books",
+      "explosives"
+     ],
+     "tags": [
+      "floor",
+      "shelves",
+      "ground"
+     ],
+     "usages": [
+      "Military",
+      "Police",
+      "Medic",
+      "Firefighter",
+      "Industrial",
+      "Farm",
+      "Coast",
+      "Town",
+      "Village",
+      "Hunting",
+      "Office",
+      "School",
+      "Prison",
+      "Lunapark",
+      "SeasonalEvent",
+      "ContaminatedArea",
+      "Historical",
+      "MilitaryEast",
+      "MilitaryWest"
+     ],
+     "values": [
+      "Tier1",
+      "Tier2",
+      "Tier3",
+      "Tier4",
+      "Unique"
+     ],
+     "userUsages": [
+      {
+       "name": "TownVillage",
+       "members": [
+        "Town",
+        "Village"
+       ]
+      },
+      {
+       "name": "TownVillageOfficeSchool",
+       "members": [
+        "Town",
+        "Village",
+        "Office",
+        "School"
+       ]
+      }
+     ],
+     "userValues": [
+      {
+       "name": "Tier12",
+       "members": [
+        "Tier1",
+        "Tier2"
+       ]
+      },
+      {
+       "name": "Tier23",
+       "members": [
+        "Tier2",
+        "Tier3"
+       ]
+      },
+      {
+       "name": "Tier123",
+       "members": [
+        "Tier1",
+        "Tier2",
+        "Tier3"
+       ]
+      }
+     ]
+    }
+   },
+   "latestSeen": {
+    "commit": "69c98ce6d86f05aa1c19484007e450b0a4718957",
+    "commitDate": "2026-11-30",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "namalsk": {
+   "status": "verified",
+   "current": {
+    "commit": "fa68ed3eafce5cdd24925aacbc589d0f0f5a79a7",
+    "commitDate": "2026-11-21",
+    "files": [
+     {
+      "path": "Mission Files/regular.namalsk/cfglimitsdefinition.xml",
+      "sha256": "a907817551ade8ebd101caa4b81c2669b8473296c6e40a99deed8009e1c9383b"
+     },
+     {
+      "path": "Mission Files/regular.namalsk/cfglimitsdefinitionuser.xml",
+      "sha256": "65f621a3cb842d8612303b9f2a10c9f0315d52e629622b1f4624c95671c5ebb7"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 11,
+     "tags": 11,
+     "usages": 0,
+     "values": 7,
+     "userUsages": 0,
+     "userValues": 19
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null
+   },
+   "latestSeen": {
+    "commit": "fa68ed3eafce5cdd24925aacbc589d0f0f5a79a7",
+    "commitDate": "2026-11-21",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "namalsk-hardcore": {
+   "status": "verified",
+   "current": {
+    "commit": "fa68ed3eafce5cdd24925aacbc589d0f0f5a79a7",
+    "commitDate": "2026-11-21",
+    "files": [
+     {
+      "path": "Mission Files/hardcore.namalsk/cfglimitsdefinition.xml",
+      "sha256": "a907817551ade8ebd101caa4b81c2669b8473296c6e40a99deed8009e1c9383b"
+     },
+     {
+      "path": "Mission Files/hardcore.namalsk/cfglimitsdefinitionuser.xml",
+      "sha256": "65f621a3cb842d8612303b9f2a10c9f0315d52e629622b1f4624c95671c5ebb7"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 11,
+     "tags": 11,
+     "usages": 0,
+     "values": 7,
+     "userUsages": 0,
+     "userValues": 19
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null
+   },
+   "latestSeen": {
+    "commit": "fa68ed3eafce5cdd24925aacbc589d0f0f5a79a7",
+    "commitDate": "2026-11-21",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "deerisle": {
+   "status": "verified",
+   "current": {
+    "commit": "2936ad2d930b62e9142aa8b3f4bcae2a42451d6a",
+    "commitDate": "2024-11-27",
+    "files": [
+     {
+      "path": "V5.9/empty.deerisle/cfglimitsdefinition.xml",
+      "sha256": "26629a5256803b95ed0af0440617facf365884853a0621ace09361bcb6e8fa72"
+     },
+     {
+      "path": "V5.9/empty.deerisle/cfglimitsdefinitionuser.xml",
+      "sha256": "31dedc1c26a8a5eff536c15fb5b5f871b59152fdc2a887b850feadecb7c94988"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 10,
+     "tags": 3,
+     "usages": 30,
+     "values": 10,
+     "userUsages": 2,
+     "userValues": 1
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null
+   },
+   "latestSeen": {
+    "commit": "2936ad2d930b62e9142aa8b3f4bcae2a42451d6a",
+    "commitDate": "2024-11-27",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "banov": {
+   "status": "verified",
+   "current": {
+    "commit": "6a0a4874eb16cf0e3f168b15d4fd6e24d0009cbe",
+    "commitDate": "2026-11-23",
+    "files": [
+     {
+      "path": "dayzOffline.banov/cfglimitsdefinition.xml",
+      "sha256": "61040d0d2678dd609d98571d31cf1f1eb5ca1199f7a162bf9f20594eccfe3433"
+     },
+     {
+      "path": "dayzOffline.banov/cfglimitsdefinitionuser.xml",
+      "sha256": "8a0b3e87b6a0838ce3241fff838871d6e89835724e49fadc549ef7cd5cb9a497"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 10,
+     "tags": 4,
+     "usages": 19,
+     "values": 5,
+     "userUsages": 2,
+     "userValues": 6
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null
+   },
+   "latestSeen": {
+    "commit": "6a0a4874eb16cf0e3f168b15d4fd6e24d0009cbe",
+    "commitDate": "2026-11-23",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "banov-frost": {
+   "status": "verified",
+   "current": {
+    "commit": "d7ce9eeaf9ca65705f5d3aaf22e9569ca16338f4",
+    "commitDate": "2026-10-23",
+    "files": [
+     {
+      "path": "dayzOffline.banovfrost/cfglimitsdefinition.xml",
+      "sha256": "61040d0d2678dd609d98571d31cf1f1eb5ca1199f7a162bf9f20594eccfe3433"
+     },
+     {
+      "path": "dayzOffline.banovfrost/cfglimitsdefinitionuser.xml",
+      "sha256": "8a0b3e87b6a0838ce3241fff838871d6e89835724e49fadc549ef7cd5cb9a497"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 10,
+     "tags": 4,
+     "usages": 19,
+     "values": 5,
+     "userUsages": 2,
+     "userValues": 6
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null
+   },
+   "latestSeen": {
+    "commit": "d7ce9eeaf9ca65705f5d3aaf22e9569ca16338f4",
+    "commitDate": "2026-10-23",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "chiemsee": {
+   "status": "outdated",
+   "current": {
+    "commit": "1dfc8167de8511d9aba2a652e5d60f37bf8345e6",
+    "commitDate": "2023-09-29",
+    "files": [
+     {
+      "path": "dayzoffline.chiemsee/cfglimitsdefinition.xml",
+      "sha256": "071fda9a68ca19730cbaf9ccda2db3d9f6df4c9a7b95882dbdc4c7e5b0312cee"
+     },
+     {
+      "path": "dayzoffline.chiemsee/cfglimitsdefinitionuser.xml",
+      "sha256": "e73db454e8e9fac27f57343165df0816cb5637e886e7b22c785142476fc6e423"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 8,
+     "tags": 3,
+     "usages": 18,
+     "values": 5,
+     "userUsages": 2,
+     "userValues": 6
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null
+   },
+   "latestSeen": {
+    "commit": "1dfc8167de8511d9aba2a652e5d60f37bf8345e6",
+    "commitDate": "2023-09-29",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "chiemsee-updated": {
+   "status": "verified",
+   "current": {
+    "commit": "5265a5b1f059eed123446ac2df10d8dbc4a4f369",
+    "commitDate": "2025-02-01",
+    "files": [
+     {
+      "path": "dayzoffline.chiemsee/cfglimitsdefinition.xml",
+      "sha256": "7455a49f570f8a85581f01d537e1c3dc05fb981c7ade6a4b64dd4e9df76065fe"
+     },
+     {
+      "path": "dayzoffline.chiemsee/cfglimitsdefinitionuser.xml",
+      "sha256": "e73db454e8e9fac27f57343165df0816cb5637e886e7b22c785142476fc6e423"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 8,
+     "tags": 3,
+     "usages": 18,
+     "values": 5,
+     "userUsages": 2,
+     "userValues": 6
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null
+   },
+   "latestSeen": {
+    "commit": "5265a5b1f059eed123446ac2df10d8dbc4a4f369",
+    "commitDate": "2025-02-01",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "rostow": {
+   "status": "verified",
+   "current": {
+    "commit": "11c2b6b79c2c88cb272c5a536d37c158e30234aa",
+    "commitDate": "2026-04-15",
+    "files": [
+     {
+      "path": "Rostow/mission/cfglimitsdefinition.xml",
+      "sha256": "1d025aeb81141d001c3ba07475781208ee4559db0dafbe0992f6b055101d3ace"
+     },
+     {
+      "path": "Rostow/mission/cfglimitsdefinitionuser.xml",
+      "sha256": "86277d364f042f33c2b8129aa1a4f8870d77d9f1a06f32f8dbb8a4eadd42f3af"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 8,
+     "tags": 3,
+     "usages": 17,
+     "values": 4,
+     "userUsages": 2,
+     "userValues": 6
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null
+   },
+   "latestSeen": {
+    "commit": "11c2b6b79c2c88cb272c5a536d37c158e30234aa",
+    "commitDate": "2026-04-15",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "esseker": {
+   "status": "outdated",
+   "current": {
+    "commit": "57ac9996aa884937d7e8164ef8017dd55aaba673",
+    "commitDate": "2021-07-18",
+    "files": [
+     {
+      "path": "Mission Files/dayzOffline.Esseker/cfglimitsdefinition.xml",
+      "sha256": "34aa8c0b7dd878056cd10f60ed266df3ad84d24beea31d8bb22f335ca0b2d731"
+     },
+     {
+      "path": "Mission Files/dayzOffline.Esseker/cfglimitsdefinitionuser.xml",
+      "sha256": "6c9a20fe2876b6d491dbba6089c43b9d4458a93164f2484898d778b8926a2e70"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 8,
+     "tags": 3,
+     "usages": 13,
+     "values": 4,
+     "userUsages": 2,
+     "userValues": 3
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null
+   },
+   "latestSeen": {
+    "commit": "57ac9996aa884937d7e8164ef8017dd55aaba673",
+    "commitDate": "2021-07-18",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "takistanplus": {
+   "status": "verified",
+   "current": {
+    "commit": "871ca1430e5d5e02d8bf58582a210c41f02304aa",
+    "commitDate": "2026-10-25",
+    "files": [
+     {
+      "path": "TakistanPlus/mission/cfglimitsdefinition.xml",
+      "sha256": "838ec6bba6829f99a374129e56dfb26eac5643da24749ed8a85c7485c359d35b"
+     },
+     {
+      "path": "TakistanPlus/mission/cfglimitsdefinitionuser.xml",
+      "sha256": "86277d364f042f33c2b8129aa1a4f8870d77d9f1a06f32f8dbb8a4eadd42f3af"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 8,
+     "tags": 3,
+     "usages": 15,
+     "values": 4,
+     "userUsages": 2,
+     "userValues": 6
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null
+   },
+   "latestSeen": {
+    "commit": "871ca1430e5d5e02d8bf58582a210c41f02304aa",
+    "commitDate": "2026-10-25",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "swansisland": {
+   "status": "outdated",
+   "current": {
+    "commit": "2bac76d610dda25e270844dff9ee07a7999d4ba9",
+    "commitDate": "2023-09-05",
+    "files": [
+     {
+      "path": "empty.swansisland/cfglimitsdefinition.xml",
+      "sha256": "15faba6a8c49ce1154607dfc5aab7d1a2a9a879038460c0cfbc81f4a00dd5453"
+     },
+     {
+      "path": "empty.swansisland/cfglimitsdefinitionuser.xml",
+      "sha256": "e73db454e8e9fac27f57343165df0816cb5637e886e7b22c785142476fc6e423"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 9,
+     "tags": 3,
+     "usages": 22,
+     "values": 15,
+     "userUsages": 2,
+     "userValues": 6
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null
+   },
+   "latestSeen": {
+    "commit": "2bac76d610dda25e270844dff9ee07a7999d4ba9",
+    "commitDate": "2023-09-05",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "pripyat": {
+   "status": "verified",
+   "current": {
+    "commit": "5e1a4c67c77d537ae9d7f96d121bf1accacc376e",
+    "commitDate": "2024-02-14",
+    "files": [
+     {
+      "path": "serverMission.Pripyat/cfglimitsdefinition.xml",
+      "sha256": "4cd7f92a9684e2d5496345417404684c1facf255e229661883f9ab33e5502919"
+     },
+     {
+      "path": "serverMission.Pripyat/cfglimitsdefinitionuser.xml",
+      "sha256": "e73db454e8e9fac27f57343165df0816cb5637e886e7b22c785142476fc6e423"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 8,
+     "tags": 3,
+     "usages": 17,
+     "values": 5,
+     "userUsages": 2,
+     "userValues": 6
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null
+   },
+   "latestSeen": {
+    "commit": "5e1a4c67c77d537ae9d7f96d121bf1accacc376e",
+    "commitDate": "2024-02-14",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "iztek": {
+   "status": "verified",
+   "current": {
+    "commit": "4b1a3ce7581f93ff14a10e9d4fdb623c93b888ba",
+    "commitDate": "2026-10-15",
+    "files": [
+     {
+      "path": "dayzOffline.Iztek/cfglimitsdefinition.xml",
+      "sha256": "6756197cf5d59b2b38f3a16289c606864d71c076e8e766b3713253b872726777"
+     },
+     {
+      "path": "dayzOffline.Iztek/cfglimitsdefinitionuser.xml",
+      "sha256": "f12a62b932ece56769ceb481861152722b304d94c94a2f717271aa39ef5a6ce6"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 19,
+     "tags": 7,
+     "usages": 23,
+     "values": 7,
+     "userUsages": 2,
+     "userValues": 18
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null
+   },
+   "latestSeen": {
+    "commit": "4b1a3ce7581f93ff14a10e9d4fdb623c93b888ba",
+    "commitDate": "2026-10-15",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "alteria": {
+   "status": "verified",
+   "current": {
+    "commit": "3e69cda34c50c4c02ca7d458e99d395a719752ad",
+    "commitDate": "2024-07-29",
+    "files": [
+     {
+      "path": "empty.alteria/cfglimitsdefinition.xml",
+      "sha256": "a7b7e25435cf27dce1910d79319b9481cac753d7de61a0a46bcb3623cbf2838b"
+     },
+     {
+      "path": "empty.alteria/cfglimitsdefinitionuser.xml",
+      "sha256": "221af9364dd77d598f9fb91aa0af55a39670358d0f4a1ec387b8f12896f34bd9"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 9,
+     "tags": 3,
+     "usages": 27,
+     "values": 5,
+     "userUsages": 2,
+     "userValues": 1
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null
+   },
+   "latestSeen": {
+    "commit": "3e69cda34c50c4c02ca7d458e99d395a719752ad",
+    "commitDate": "2024-07-29",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "yiprit": {
+   "status": "outdated",
+   "current": {
+    "commit": "cd89e0262cd49dd58d1c61bb708faf0c69b9acf4",
+    "commitDate": "2023-12-23",
+    "files": [
+     {
+      "path": "dayzOffline.Yiprit/cfgLimitsDefinition.xml",
+      "sha256": "4c826d3ab38e22235a61bfd579ba7f6558b87aee62fd613914cd9b6e30d3a36e"
+     },
+     {
+      "path": "dayzOffline.Yiprit/cfgLimitsDefinitionUser.xml",
+      "sha256": "e73db454e8e9fac27f57343165df0816cb5637e886e7b22c785142476fc6e423"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 8,
+     "tags": 3,
+     "usages": 16,
+     "values": 4,
+     "userUsages": 2,
+     "userValues": 6
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null,
+    "definitions": {
+     "categories": [
+      "tools",
+      "containers",
+      "clothes",
+      "vehiclesparts",
+      "food",
+      "weapons",
+      "books",
+      "explosives"
+     ],
+     "tags": [
+      "floor",
+      "shelves",
+      "ground"
+     ],
+     "usages": [
+      "Military",
+      "Police",
+      "Medic",
+      "Firefighter",
+      "Industrial",
+      "Farm",
+      "Coast",
+      "Town",
+      "Village",
+      "Hunting",
+      "Office",
+      "School",
+      "Prison",
+      "Lunapark",
+      "SeasonalEvent",
+      "ContaminatedArea"
+     ],
+     "values": [
+      "Tier1",
+      "Tier2",
+      "Tier3",
+      "Tier4"
+     ],
+     "userUsages": [
+      {
+       "name": "TownVillage",
+       "members": [
+        "Town",
+        "Village"
+       ]
+      },
+      {
+       "name": "TownVillageOfficeSchool",
+       "members": [
+        "Town",
+        "Village",
+        "Office",
+        "School"
+       ]
+      }
+     ],
+     "userValues": [
+      {
+       "name": "Tier12",
+       "members": [
+        "Tier1",
+        "Tier2"
+       ]
+      },
+      {
+       "name": "Tier23",
+       "members": [
+        "Tier2",
+        "Tier3"
+       ]
+      },
+      {
+       "name": "Tier34",
+       "members": [
+        "Tier3",
+        "Tier4"
+       ]
+      },
+      {
+       "name": "Tier123",
+       "members": [
+        "Tier1",
+        "Tier2",
+        "Tier3"
+       ]
+      },
+      {
+       "name": "Tier234",
+       "members": [
+        "Tier2",
+        "Tier3",
+        "Tier4"
+       ]
+      },
+      {
+       "name": "Tier1234",
+       "members": [
+        "Tier1",
+        "Tier2",
+        "Tier3",
+        "Tier4"
+       ]
+      }
+     ]
+    }
+   },
+   "latestSeen": {
+    "commit": "cd89e0262cd49dd58d1c61bb708faf0c69b9acf4",
+    "commitDate": "2023-12-23",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "vela": {
+   "status": "outdated",
+   "current": {
+    "commit": "4854bc48b7f7cb40d4c7edad45a34d29d98b6cb1",
+    "commitDate": "2022-12-29",
+    "files": [
+     {
+      "path": "empty.Vela/cfglimitsdefinition.xml",
+      "sha256": "04077d1d6717c33caf43744704ee24765659161b1917383f914d02a167ffb5e6"
+     },
+     {
+      "path": "empty.Vela/cfglimitsdefinitionuser.xml",
+      "sha256": "e73db454e8e9fac27f57343165df0816cb5637e886e7b22c785142476fc6e423"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 13,
+     "tags": 15,
+     "usages": 0,
+     "values": 5,
+     "userUsages": 2,
+     "userValues": 6
+    },
+    "validation": {
+     "ok": true,
+     "warnings": [
+      "user usage group \"TownVillage\" references undefined usage \"Town\"",
+      "user usage group \"TownVillage\" references undefined usage \"Village\"",
+      "user usage group \"TownVillageOfficeSchool\" references undefined usage \"Town\"",
+      "user usage group \"TownVillageOfficeSchool\" references undefined usage \"Village\"",
+      "user usage group \"TownVillageOfficeSchool\" references undefined usage \"Office\"",
+      "user usage group \"TownVillageOfficeSchool\" references undefined usage \"School\""
+     ]
+    },
+    "changes": null
+   },
+   "latestSeen": {
+    "commit": "4854bc48b7f7cb40d4c7edad45a34d29d98b6cb1",
+    "commitDate": "2022-12-29",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "nyheim": {
+   "status": "outdated",
+   "current": {
+    "commit": "ac53e28616fdf97fb1cb0310db9dea22609e2e2e",
+    "commitDate": "2023-06-14",
+    "files": [
+     {
+      "path": ".SERVER_FILES/dayzOffline.nyheim/cfglimitsdefinition.xml",
+      "sha256": "fa73fe1b9e3729f821538aa0ee4f46f6b0817fc6f15b94352d34f27198c224b6"
+     },
+     {
+      "path": ".SERVER_FILES/dayzOffline.nyheim/cfglimitsdefinitionuser.xml",
+      "sha256": "e73db454e8e9fac27f57343165df0816cb5637e886e7b22c785142476fc6e423"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 8,
+     "tags": 2,
+     "usages": 13,
+     "values": 4,
+     "userUsages": 2,
+     "userValues": 6
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null
+   },
+   "latestSeen": {
+    "commit": "ac53e28616fdf97fb1cb0310db9dea22609e2e2e",
+    "commitDate": "2023-06-14",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "pnw": {
+   "status": "verified",
+   "current": {
+    "commit": "04acc0542f15e8c5c9a58c5106127f7df3536dab",
+    "commitDate": "2025-01-06",
+    "files": [
+     {
+      "path": "Summer/empty.pnw/cfglimitsdefinition.xml",
+      "sha256": "be989a40c63793bfa169e5f2b8ab1bd5dce345e48abc73ba6f5b751b324d0b88"
+     },
+     {
+      "path": "Summer/empty.pnw/cfglimitsdefinitionuser.xml",
+      "sha256": "6c9a20fe2876b6d491dbba6089c43b9d4458a93164f2484898d778b8926a2e70"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 8,
+     "tags": 3,
+     "usages": 18,
+     "values": 4,
+     "userUsages": 2,
+     "userValues": 3
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null
+   },
+   "latestSeen": {
+    "commit": "04acc0542f15e8c5c9a58c5106127f7df3536dab",
+    "commitDate": "2025-01-06",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "pnw-winter": {
+   "status": "verified",
+   "current": {
+    "commit": "04acc0542f15e8c5c9a58c5106127f7df3536dab",
+    "commitDate": "2025-01-06",
+    "files": [
+     {
+      "path": "Winter/empty.pnw/cfglimitsdefinition.xml",
+      "sha256": "be989a40c63793bfa169e5f2b8ab1bd5dce345e48abc73ba6f5b751b324d0b88"
+     },
+     {
+      "path": "Winter/empty.pnw/cfglimitsdefinitionuser.xml",
+      "sha256": "6c9a20fe2876b6d491dbba6089c43b9d4458a93164f2484898d778b8926a2e70"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 8,
+     "tags": 3,
+     "usages": 18,
+     "values": 4,
+     "userUsages": 2,
+     "userValues": 3
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null
+   },
+   "latestSeen": {
+    "commit": "04acc0542f15e8c5c9a58c5106127f7df3536dab",
+    "commitDate": "2025-01-06",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "bitterroot": {
+   "status": "verified",
+   "current": {
+    "commit": "ef9167f852c3eb2d03e38136cb042aebbc05de1b",
+    "commitDate": "2026-10-26",
+    "files": [
+     {
+      "path": "empty.Bitterroot/cfglimitsdefinition.xml",
+      "sha256": "778a80825c66d808e6975f91c44385becfe8e028ce8f0537cfe3a52839a487dc"
+     },
+     {
+      "path": "empty.Bitterroot/cfglimitsdefinitionuser.xml",
+      "sha256": "09a7c7d1b355c1bae72dda75d13db5d718af3508ce9797ec0c55b6cb41a9d9f8"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 8,
+     "tags": 3,
+     "usages": 23,
+     "values": 6,
+     "userUsages": 2,
+     "userValues": 6
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null
+   },
+   "latestSeen": {
+    "commit": "ef9167f852c3eb2d03e38136cb042aebbc05de1b",
+    "commitDate": "2026-10-26",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "anastara": {
+   "status": "verified",
+   "current": {
+    "commit": "c88860da436d170d78ee5740ca641f33dcf3fdaf",
+    "commitDate": "2026-10-17",
+    "files": [
+     {
+      "path": "dayzOffline.anastara/cfglimitsdefinition.xml",
+      "sha256": "1846582a6673f91aba77853eba0d948218937d700845b62098aae5531f6aa891"
+     },
+     {
+      "path": "dayzOffline.anastara/cfglimitsdefinitionuser.xml",
+      "sha256": "e73db454e8e9fac27f57343165df0816cb5637e886e7b22c785142476fc6e423"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 15,
+     "tags": 10,
+     "usages": 23,
+     "values": 5,
+     "userUsages": 2,
+     "userValues": 6
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null
+   },
+   "latestSeen": {
+    "commit": "c88860da436d170d78ee5740ca641f33dcf3fdaf",
+    "commitDate": "2026-10-17",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "arsteinen": {
+   "status": "verified",
+   "current": {
+    "commit": "c3f70055aed43c51e7869c743c794deb3fd8e85d",
+    "commitDate": "2026-11-15",
+    "files": [
+     {
+      "path": "empty.arsteinen/cfglimitsdefinition.xml",
+      "sha256": "2d55a71e3bacb97e98698ea799f261773c42f60a9977567f5bed1e6da2e21c6f"
+     },
+     {
+      "path": "empty.arsteinen/cfglimitsdefinitionuser.xml",
+      "sha256": "a154fb26041c57bca3eb0961fcd4aeabf1515d4aa4a53c5317b3d12c9051e615"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 8,
+     "tags": 3,
+     "usages": 16,
+     "values": 5,
+     "userUsages": 2,
+     "userValues": 5
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null,
+    "definitions": {
+     "categories": [
+      "tools",
+      "containers",
+      "clothes",
+      "vehiclesparts",
+      "food",
+      "weapons",
+      "books",
+      "explosives"
+     ],
+     "tags": [
+      "floor",
+      "shelves",
+      "ground"
+     ],
+     "usages": [
+      "Military",
+      "Police",
+      "Medic",
+      "Firefighter",
+      "Industrial",
+      "Farm",
+      "Coast",
+      "Town",
+      "Village",
+      "Hunting",
+      "Office",
+      "School",
+      "Prison",
+      "SeasonalEvent",
+      "ContaminatedArea",
+      "Underground"
+     ],
+     "values": [
+      "Tier1",
+      "Tier2",
+      "Tier3",
+      "Tier4",
+      "Tier5"
+     ],
+     "userUsages": [
+      {
+       "name": "TownVillage",
+       "members": [
+        "Town",
+        "Village"
+       ]
+      },
+      {
+       "name": "TownVillageOfficeSchool",
+       "members": [
+        "Town",
+        "Village",
+        "Office",
+        "School"
+       ]
+      }
+     ],
+     "userValues": [
+      {
+       "name": "Tier1",
+       "members": [
+        "Tier1"
+       ]
+      },
+      {
+       "name": "Tier12",
+       "members": [
+        "Tier1",
+        "Tier2"
+       ]
+      },
+      {
+       "name": "Tier123",
+       "members": [
+        "Tier1",
+        "Tier2",
+        "Tier3"
+       ]
+      },
+      {
+       "name": "Tier1234",
+       "members": [
+        "Tier1",
+        "Tier2",
+        "Tier3",
+        "Tier3"
+       ]
+      },
+      {
+       "name": "Tier12345",
+       "members": [
+        "Tier1",
+        "Tier2",
+        "Tier3",
+        "Tier4",
+        "Tier5"
+       ]
+      }
+     ]
+    }
+   },
+   "latestSeen": {
+    "commit": "c3f70055aed43c51e7869c743c794deb3fd8e85d",
+    "commitDate": "2026-11-15",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "arsteinen-snow": {
+   "status": "verified",
+   "current": {
+    "commit": "347b435df8c75478e7b0a6b07e79386daedfaf77",
+    "commitDate": "2026-04-09",
+    "files": [
+     {
+      "path": "empty.arsteinen_snow/cfglimitsdefinition.xml",
+      "sha256": "b6ccc2e8b4f42b670afca997d4dd54d98a38ee16040731c74a7af3a4385379e5"
+     },
+     {
+      "path": "empty.arsteinen_snow/cfglimitsdefinitionuser.xml",
+      "sha256": "a154fb26041c57bca3eb0961fcd4aeabf1515d4aa4a53c5317b3d12c9051e615"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 8,
+     "tags": 3,
+     "usages": 15,
+     "values": 5,
+     "userUsages": 2,
+     "userValues": 5
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null,
+    "definitions": {
+     "categories": [
+      "tools",
+      "containers",
+      "clothes",
+      "vehiclesparts",
+      "food",
+      "weapons",
+      "books",
+      "explosives"
+     ],
+     "tags": [
+      "floor",
+      "shelves",
+      "ground"
+     ],
+     "usages": [
+      "Military",
+      "Police",
+      "Medic",
+      "Firefighter",
+      "Industrial",
+      "Farm",
+      "Coast",
+      "Town",
+      "Village",
+      "Hunting",
+      "Office",
+      "School",
+      "Prison",
+      "SeasonalEvent",
+      "ContaminatedArea"
+     ],
+     "values": [
+      "Tier1",
+      "Tier2",
+      "Tier3",
+      "Tier4",
+      "Tier5"
+     ],
+     "userUsages": [
+      {
+       "name": "TownVillage",
+       "members": [
+        "Town",
+        "Village"
+       ]
+      },
+      {
+       "name": "TownVillageOfficeSchool",
+       "members": [
+        "Town",
+        "Village",
+        "Office",
+        "School"
+       ]
+      }
+     ],
+     "userValues": [
+      {
+       "name": "Tier1",
+       "members": [
+        "Tier1"
+       ]
+      },
+      {
+       "name": "Tier12",
+       "members": [
+        "Tier1",
+        "Tier2"
+       ]
+      },
+      {
+       "name": "Tier123",
+       "members": [
+        "Tier1",
+        "Tier2",
+        "Tier3"
+       ]
+      },
+      {
+       "name": "Tier1234",
+       "members": [
+        "Tier1",
+        "Tier2",
+        "Tier3",
+        "Tier3"
+       ]
+      },
+      {
+       "name": "Tier12345",
+       "members": [
+        "Tier1",
+        "Tier2",
+        "Tier3",
+        "Tier4",
+        "Tier5"
+       ]
+      }
+     ]
+    }
+   },
+   "latestSeen": {
+    "commit": "347b435df8c75478e7b0a6b07e79386daedfaf77",
+    "commitDate": "2026-04-09",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "greencounty": {
+   "status": "verified",
+   "current": {
+    "commit": "eb3d6e97f46c59c3ee07909eee7dd95089870b2b",
+    "commitDate": "2026-10-23",
+    "files": [
+     {
+      "path": "dayzOffline.GreenCounty/cfglimitsdefinition.xml",
+      "sha256": "278506750c6691a3e6998d7f244ac0792249f3740cb218efc32019cd55461973"
+     },
+     {
+      "path": "dayzOffline.GreenCounty/cfglimitsdefinitionuser.xml",
+      "sha256": "6c9a20fe2876b6d491dbba6089c43b9d4458a93164f2484898d778b8926a2e70"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 9,
+     "tags": 3,
+     "usages": 21,
+     "values": 4,
+     "userUsages": 2,
+     "userValues": 3
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null
+   },
+   "latestSeen": {
+    "commit": "eb3d6e97f46c59c3ee07909eee7dd95089870b2b",
+    "commitDate": "2026-10-23",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "greencounty-cold": {
+   "status": "verified",
+   "current": {
+    "commit": "eb3d6e97f46c59c3ee07909eee7dd95089870b2b",
+    "commitDate": "2026-10-23",
+    "files": [
+     {
+      "path": "ColdWeather.GreenCounty/cfglimitsdefinition.xml",
+      "sha256": "278506750c6691a3e6998d7f244ac0792249f3740cb218efc32019cd55461973"
+     },
+     {
+      "path": "ColdWeather.GreenCounty/cfglimitsdefinitionuser.xml",
+      "sha256": "6c9a20fe2876b6d491dbba6089c43b9d4458a93164f2484898d778b8926a2e70"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 9,
+     "tags": 3,
+     "usages": 21,
+     "values": 4,
+     "userUsages": 2,
+     "userValues": 3
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null
+   },
+   "latestSeen": {
+    "commit": "eb3d6e97f46c59c3ee07909eee7dd95089870b2b",
+    "commitDate": "2026-10-23",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "deadfall": {
+   "status": "verified",
+   "current": {
+    "commit": "6f3aa7c964bb1c56290a0c8a7b2c3ea6d39ef29e",
+    "commitDate": "2025-07-06",
+    "files": [
+     {
+      "path": "dayz.Deadfall/cfglimitsdefinition.xml",
+      "sha256": "10c104a137fed1f16d32c7ab796ee5d1e59112f0035383ef1c09e08868ff718d"
+     },
+     {
+      "path": "dayz.Deadfall/cfglimitsdefinitionuser.xml",
+      "sha256": "8224e524c99ea2c9ddc5c97df39bf3af8a24dac3bb43439a10f39fe209a5203b"
+     }
+    ],
+    "verifiedAt": "2026-12-21T19:00:00Z",
+    "counts": {
+     "categories": 12,
+     "tags": 3,
+     "usages": 22,
+     "values": 7,
+     "userUsages": 2,
+     "userValues": 4
+    },
+    "validation": {
+     "ok": true,
+     "warnings": []
+    },
+    "changes": null
+   },
+   "latestSeen": {
+    "commit": "6f3aa7c964bb1c56290a0c8a7b2c3ea6d39ef29e",
+    "commitDate": "2025-07-06",
+    "checkedAt": "2026-12-21T19:00:00Z"
+   },
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "valning": {
+   "status": "missing",
+   "current": null,
+   "latestSeen": null,
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "zagoria": {
+   "status": "missing",
+   "current": null,
+   "latestSeen": null,
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "melkart": {
+   "status": "missing",
+   "current": null,
+   "latestSeen": null,
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "stuartisland": {
+   "status": "missing",
+   "current": null,
+   "latestSeen": null,
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "lux": {
+   "status": "missing",
+   "current": null,
+   "latestSeen": null,
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  },
+  "arland": {
+   "status": "missing",
+   "current": null,
+   "latestSeen": null,
+   "pending": null,
+   "lastChecked": "2026-12-21T19:00:00Z",
+   "history": []
+  }
+ }
+}

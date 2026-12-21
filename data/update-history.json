@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "runs": [
+  {
+   "at": "2026-12-21T19:00:00Z",
+   "trigger": "initial",
+   "ok": true,
+   "checked": 36,
+   "updated": [],
+   "unchanged": [],
+   "failed": [],
+   "pending": [],
+   "discoveries": [],
+   "notes": [
+    "Initial verification: every source cloned, files hashed and validated by hand."
+   ]
+  }
+ ]
+}

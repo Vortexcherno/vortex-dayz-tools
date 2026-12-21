@@ -1,0 +1,71 @@
+name: Update map definitions
+
+# Checks every registered map source daily, validates any changes, archives the previous
+# version, commits the map database and redeploys the site. Runs only on free GitHub-hosted runners.
+on:
+  schedule:
+    - cron: '17 7 * * *' # daily, 07:17 UTC
+  workflow_dispatch:
+    inputs:
+      only:
+        description: 'Only check these map ids (comma separated, empty = all)'
+        required: false
+        default: ''
+      rollback:
+        description: 'Roll a map back to an archived version: <map-id>@<commit>'
+        required: false
+        default: ''
+
+# Least privilege: nothing by default; each job asks only for what it needs.
+permissions: {}
+
+concurrency:
+  group: map-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write # commit the updated data/*.json
+    outputs:
+      changed: ${{ steps.run.outputs.changed }}
+      definitions_changed: ${{ steps.run.outputs.definitions_changed }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Check sources and update the map database
+        id: run
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }} # read-only use, raises the API rate limit
+          ONLY: ${{ inputs.only }}
+          ROLLBACK: ${{ inputs.rollback }}
+        run: npx vite-node scripts/update-maps.ts -- --only "$ONLY" --rollback "$ROLLBACK" --trigger "${{ github.event_name }}"
+      - name: Validate the result before it can be published
+        run: npx vite-node scripts/validate-maps.ts
+      - name: Run the test suite against the new data
+        run: npm test
+      - name: Commit the map database
+        if: steps.run.outputs.changed == 'true'
+        run: |
+          git config user.name "vortex-map-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/map-versions.json data/update-history.json
+          git commit -m "Map database update $(date -u +%Y-%m-%d)" -m "Automated by update-maps.yml"
+          git push
+
+  # A push made with GITHUB_TOKEN does not trigger other push workflows, so deploy is called directly.
+  # The daily commit also counts as repository activity, which keeps GitHub from pausing the schedule.
+  deploy:
+    needs: update
+    if: needs.update.outputs.changed == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy.yml
