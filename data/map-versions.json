@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-21T19:00:00Z",
- "lastSuccessfulCheck": "2026-12-21T19:00:00Z",
+ "generatedAt": "2026-12-22T14:58:21.179Z",
+ "lastSuccessfulCheck": "2026-12-22T14:58:21.179Z",
  "maps": {
   "chernarusplus": {
    "status": "verified",
@@ -145,10 +145,10 @@
    "latestSeen": {
     "commit": "c20a6ac521ced0e8be437a66a468c59e707a5778",
     "commitDate": "2026-11-30",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
    "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "enoch": {
@@ -269,10 +269,10 @@
    "latestSeen": {
     "commit": "85059c84eb777b31c2ac6883356f4304507a96b1",
     "commitDate": "2026-11-30",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
    "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "sakhal": {
@@ -418,10 +418,10 @@
    "latestSeen": {
     "commit": "3b8ead0bcc56687650a52f06f191a1326fda7cc1",
     "commitDate": "2026-11-30",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
    "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "nasdara": {
@@ -544,10 +544,10 @@
    "latestSeen": {
     "commit": "69c98ce6d86f05aa1c19484007e450b0a4718957",
     "commitDate": "2026-11-30",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
    "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "namalsk": {
@@ -583,10 +583,10 @@
    "latestSeen": {
     "commit": "fa68ed3eafce5cdd24925aacbc589d0f0f5a79a7",
     "commitDate": "2026-11-21",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
    "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "namalsk-hardcore": {
@@ -622,10 +622,10 @@
    "latestSeen": {
     "commit": "fa68ed3eafce5cdd24925aacbc589d0f0f5a79a7",
     "commitDate": "2026-11-21",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
    "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "deerisle": {
@@ -661,10 +661,10 @@
    "latestSeen": {
     "commit": "2936ad2d930b62e9142aa8b3f4bcae2a42451d6a",
     "commitDate": "2024-11-27",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
    "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "banov": {
@@ -700,10 +700,20 @@
    "latestSeen": {
     "commit": "6a0a4874eb16cf0e3f168b15d4fd6e24d0009cbe",
     "commitDate": "2026-11-23",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "workshopUpdated": "2026-12-14T13:23:28.000Z",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
-   "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "pending": {
+    "kind": "awaiting-files",
+    "workshopUpdated": "2026-12-14T13:23:28.000Z",
+    "detail": "The Banov Workshop item was updated 2026-12-14, after the mission files were last changed (2026-11-23). If the update changed the economy, the new files have not been published yet. The last verified version is kept.",
+    "missingFiles": [
+     "dayzOffline.banov/cfglimitsdefinition.xml"
+    ],
+    "detectedAt": "2026-12-22T14:58:21.179Z",
+    "sourceUrl": "https://github.com/KubeloLive/Banov-Central-Economy/tree/HEAD/dayzOffline.banov"
+   },
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "banov-frost": {
@@ -739,10 +749,20 @@
    "latestSeen": {
     "commit": "d7ce9eeaf9ca65705f5d3aaf22e9569ca16338f4",
     "commitDate": "2026-10-23",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "workshopUpdated": "2026-12-14T13:23:28.000Z",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
-   "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "pending": {
+    "kind": "awaiting-files",
+    "workshopUpdated": "2026-12-14T13:23:28.000Z",
+    "detail": "The Banov (Frost) Workshop item was updated 2026-12-14, after the mission files were last changed (2026-10-23). If the update changed the economy, the new files have not been published yet. The last verified version is kept.",
+    "missingFiles": [
+     "dayzOffline.banovfrost/cfglimitsdefinition.xml"
+    ],
+    "detectedAt": "2026-12-22T14:58:21.179Z",
+    "sourceUrl": "https://github.com/KubeloLive/Banov-Central-Economy/tree/HEAD/dayzOffline.banovfrost"
+   },
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "chiemsee": {
@@ -778,10 +798,20 @@
    "latestSeen": {
     "commit": "1dfc8167de8511d9aba2a652e5d60f37bf8345e6",
     "commitDate": "2023-09-29",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "workshopUpdated": "2024-12-24T22:48:33.000Z",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
-   "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "pending": {
+    "kind": "awaiting-files",
+    "workshopUpdated": "2024-12-24T22:48:33.000Z",
+    "detail": "The Chiemsee Workshop item was updated 2024-12-24, after the mission files were last changed (2023-09-29). If the update changed the economy, the new files have not been published yet. The last verified version is kept.",
+    "missingFiles": [
+     "dayzoffline.chiemsee/cfglimitsdefinition.xml"
+    ],
+    "detectedAt": "2026-12-22T14:58:21.179Z",
+    "sourceUrl": "https://github.com/Tyson89/Mission-Files/tree/HEAD/dayzoffline.chiemsee"
+   },
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "chiemsee-updated": {
@@ -817,10 +847,11 @@
    "latestSeen": {
     "commit": "5265a5b1f059eed123446ac2df10d8dbc4a4f369",
     "commitDate": "2025-02-01",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "workshopUpdated": "2024-12-24T22:48:33.000Z",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
    "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "rostow": {
@@ -856,10 +887,11 @@
    "latestSeen": {
     "commit": "11c2b6b79c2c88cb272c5a536d37c158e30234aa",
     "commitDate": "2026-04-15",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "workshopUpdated": "2026-04-15T14:25:05.000Z",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
    "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "esseker": {
@@ -895,10 +927,20 @@
    "latestSeen": {
     "commit": "57ac9996aa884937d7e8164ef8017dd55aaba673",
     "commitDate": "2021-07-18",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "workshopUpdated": "2021-07-20T09:41:08.000Z",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
-   "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "pending": {
+    "kind": "awaiting-files",
+    "workshopUpdated": "2021-07-20T09:41:08.000Z",
+    "detail": "The Esseker Workshop item was updated 2021-07-20, after the mission files were last changed (2021-07-18). If the update changed the economy, the new files have not been published yet. The last verified version is kept.",
+    "missingFiles": [
+     "Mission Files/dayzOffline.Esseker/cfglimitsdefinition.xml"
+    ],
+    "detectedAt": "2026-12-22T14:58:21.179Z",
+    "sourceUrl": "https://github.com/InclementDab/Esseker-Server/tree/HEAD/Mission Files/dayzOffline.Esseker"
+   },
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "takistanplus": {
@@ -934,10 +976,11 @@
    "latestSeen": {
     "commit": "871ca1430e5d5e02d8bf58582a210c41f02304aa",
     "commitDate": "2026-10-25",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "workshopUpdated": "2026-10-25T14:51:07.000Z",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
    "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "swansisland": {
@@ -973,10 +1016,11 @@
    "latestSeen": {
     "commit": "2bac76d610dda25e270844dff9ee07a7999d4ba9",
     "commitDate": "2023-09-05",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "workshopUpdated": "2021-06-21T18:34:44.000Z",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
    "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "pripyat": {
@@ -1011,11 +1055,11 @@
    },
    "latestSeen": {
     "commit": "5e1a4c67c77d537ae9d7f96d121bf1accacc376e",
-    "commitDate": "2024-02-14",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "commitDate": "2024-02-15",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
    "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "iztek": {
@@ -1051,10 +1095,20 @@
    "latestSeen": {
     "commit": "4b1a3ce7581f93ff14a10e9d4fdb623c93b888ba",
     "commitDate": "2026-10-15",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "workshopUpdated": "2026-10-31T17:09:49.000Z",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
-   "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "pending": {
+    "kind": "awaiting-files",
+    "workshopUpdated": "2026-10-31T17:09:49.000Z",
+    "detail": "The Iztek Workshop item was updated 2026-10-31, after the mission files were last changed (2026-10-15). If the update changed the economy, the new files have not been published yet. The last verified version is kept.",
+    "missingFiles": [
+     "dayzOffline.Iztek/cfglimitsdefinition.xml"
+    ],
+    "detectedAt": "2026-12-22T14:58:21.179Z",
+    "sourceUrl": "https://github.com/ItsZarge/IztekMissionFiles/tree/HEAD/dayzOffline.Iztek"
+   },
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "alteria": {
@@ -1090,10 +1144,20 @@
    "latestSeen": {
     "commit": "3e69cda34c50c4c02ca7d458e99d395a719752ad",
     "commitDate": "2024-07-29",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "workshopUpdated": "2026-10-29T08:01:43.000Z",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
-   "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "pending": {
+    "kind": "awaiting-files",
+    "workshopUpdated": "2026-10-29T08:01:43.000Z",
+    "detail": "The Alteria Workshop item was updated 2026-10-29, after the mission files were last changed (2024-07-29). If the update changed the economy, the new files have not been published yet. The last verified version is kept.",
+    "missingFiles": [
+     "empty.alteria/cfglimitsdefinition.xml"
+    ],
+    "detectedAt": "2026-12-22T14:58:21.179Z",
+    "sourceUrl": "https://github.com/johnmclane666/DayZ-Alteria-Stable/tree/HEAD/empty.alteria"
+   },
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "yiprit": {
@@ -1236,10 +1300,20 @@
    "latestSeen": {
     "commit": "cd89e0262cd49dd58d1c61bb708faf0c69b9acf4",
     "commitDate": "2023-12-23",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "workshopUpdated": "2026-10-17T00:58:43.000Z",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
-   "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "pending": {
+    "kind": "awaiting-files",
+    "workshopUpdated": "2026-10-17T00:58:43.000Z",
+    "detail": "The Yiprit Workshop item was updated 2026-10-17, after the mission files were last changed (2023-12-23). If the update changed the economy, the new files have not been published yet. The last verified version is kept.",
+    "missingFiles": [
+     "dayzOffline.Yiprit/cfgLimitsDefinition.xml"
+    ],
+    "detectedAt": "2026-12-22T14:58:21.179Z",
+    "sourceUrl": "https://github.com/M4ketech/Yiprit/tree/HEAD/dayzOffline.Yiprit"
+   },
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "vela": {
@@ -1282,10 +1356,20 @@
    "latestSeen": {
     "commit": "4854bc48b7f7cb40d4c7edad45a34d29d98b6cb1",
     "commitDate": "2022-12-29",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "workshopUpdated": "2024-09-05T14:26:12.000Z",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
-   "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "pending": {
+    "kind": "awaiting-files",
+    "workshopUpdated": "2024-09-05T14:26:12.000Z",
+    "detail": "The Vela Workshop item was updated 2024-09-05, after the mission files were last changed (2022-12-29). If the update changed the economy, the new files have not been published yet. The last verified version is kept.",
+    "missingFiles": [
+     "empty.Vela/cfglimitsdefinition.xml"
+    ],
+    "detectedAt": "2026-12-22T14:58:21.179Z",
+    "sourceUrl": "https://github.com/c4pwn/vela/tree/HEAD/empty.Vela"
+   },
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "nyheim": {
@@ -1321,10 +1405,20 @@
    "latestSeen": {
     "commit": "ac53e28616fdf97fb1cb0310db9dea22609e2e2e",
     "commitDate": "2023-06-14",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "workshopUpdated": "2026-11-06T05:29:15.000Z",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
-   "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "pending": {
+    "kind": "awaiting-files",
+    "workshopUpdated": "2026-11-06T05:29:15.000Z",
+    "detail": "The Nyheim Workshop item was updated 2026-11-06, after the mission files were last changed (2023-06-14). If the update changed the economy, the new files have not been published yet. The last verified version is kept.",
+    "missingFiles": [
+     ".SERVER_FILES/dayzOffline.nyheim/cfglimitsdefinition.xml"
+    ],
+    "detectedAt": "2026-12-22T14:58:21.179Z",
+    "sourceUrl": "https://github.com/kerkkoh/nyheim/tree/HEAD/.SERVER_FILES/dayzOffline.nyheim"
+   },
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "pnw": {
@@ -1359,11 +1453,21 @@
    },
    "latestSeen": {
     "commit": "04acc0542f15e8c5c9a58c5106127f7df3536dab",
-    "commitDate": "2025-01-06",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "commitDate": "2025-01-07",
+    "workshopUpdated": "2026-10-25T04:28:34.000Z",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
-   "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "pending": {
+    "kind": "awaiting-files",
+    "workshopUpdated": "2026-10-25T04:28:34.000Z",
+    "detail": "The PNW (Summer) Workshop item was updated 2026-10-25, after the mission files were last changed (2025-01-06). If the update changed the economy, the new files have not been published yet. The last verified version is kept.",
+    "missingFiles": [
+     "Summer/empty.pnw/cfglimitsdefinition.xml"
+    ],
+    "detectedAt": "2026-12-22T14:58:21.179Z",
+    "sourceUrl": "https://github.com/D3g0Stank/PNW-2.0-CE-and-missions/tree/HEAD/Summer/empty.pnw"
+   },
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "pnw-winter": {
@@ -1398,11 +1502,21 @@
    },
    "latestSeen": {
     "commit": "04acc0542f15e8c5c9a58c5106127f7df3536dab",
-    "commitDate": "2025-01-06",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "commitDate": "2025-01-07",
+    "workshopUpdated": "2026-10-25T04:28:34.000Z",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
-   "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "pending": {
+    "kind": "awaiting-files",
+    "workshopUpdated": "2026-10-25T04:28:34.000Z",
+    "detail": "The PNW (Winter) Workshop item was updated 2026-10-25, after the mission files were last changed (2025-01-06). If the update changed the economy, the new files have not been published yet. The last verified version is kept.",
+    "missingFiles": [
+     "Winter/empty.pnw/cfglimitsdefinition.xml"
+    ],
+    "detectedAt": "2026-12-22T14:58:21.179Z",
+    "sourceUrl": "https://github.com/D3g0Stank/PNW-2.0-CE-and-missions/tree/HEAD/Winter/empty.pnw"
+   },
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "bitterroot": {
@@ -1438,10 +1552,11 @@
    "latestSeen": {
     "commit": "ef9167f852c3eb2d03e38136cb042aebbc05de1b",
     "commitDate": "2026-10-26",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "workshopUpdated": "2025-05-19T00:36:09.000Z",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
    "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "anastara": {
@@ -1476,11 +1591,21 @@
    },
    "latestSeen": {
     "commit": "c88860da436d170d78ee5740ca641f33dcf3fdaf",
-    "commitDate": "2026-10-17",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "commitDate": "2026-10-18",
+    "workshopUpdated": "2026-10-21T15:51:55.000Z",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
-   "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "pending": {
+    "kind": "awaiting-files",
+    "workshopUpdated": "2026-10-21T15:51:55.000Z",
+    "detail": "The Anastara Workshop item was updated 2026-10-21, after the mission files were last changed (2026-10-17). If the update changed the economy, the new files have not been published yet. The last verified version is kept.",
+    "missingFiles": [
+     "dayzOffline.anastara/cfglimitsdefinition.xml"
+    ],
+    "detectedAt": "2026-12-22T14:58:21.179Z",
+    "sourceUrl": "https://github.com/BATTLESQUATCH/anastara-mission/tree/HEAD/dayzOffline.anastara"
+   },
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "arsteinen": {
@@ -1618,10 +1743,11 @@
    "latestSeen": {
     "commit": "c3f70055aed43c51e7869c743c794deb3fd8e85d",
     "commitDate": "2026-11-15",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "workshopUpdated": "2026-10-30T14:10:09.000Z",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
    "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "arsteinen-snow": {
@@ -1758,10 +1884,20 @@
    "latestSeen": {
     "commit": "347b435df8c75478e7b0a6b07e79386daedfaf77",
     "commitDate": "2026-04-09",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "workshopUpdated": "2026-10-30T14:10:09.000Z",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
-   "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "pending": {
+    "kind": "awaiting-files",
+    "workshopUpdated": "2026-10-30T14:10:09.000Z",
+    "detail": "The Arsteinen (Snow) Workshop item was updated 2026-10-30, after the mission files were last changed (2026-04-09). If the update changed the economy, the new files have not been published yet. The last verified version is kept.",
+    "missingFiles": [
+     "empty.arsteinen_snow/cfglimitsdefinition.xml"
+    ],
+    "detectedAt": "2026-12-22T14:58:21.179Z",
+    "sourceUrl": "https://github.com/philmriss78/MP-Mission-Arsteinen/tree/HEAD/empty.arsteinen_snow"
+   },
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "greencounty": {
@@ -1797,10 +1933,20 @@
    "latestSeen": {
     "commit": "eb3d6e97f46c59c3ee07909eee7dd95089870b2b",
     "commitDate": "2026-10-23",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "workshopUpdated": "2026-11-21T15:01:53.000Z",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
-   "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "pending": {
+    "kind": "awaiting-files",
+    "workshopUpdated": "2026-11-21T15:01:53.000Z",
+    "detail": "The Green County Workshop item was updated 2026-11-21, after the mission files were last changed (2026-10-23). If the update changed the economy, the new files have not been published yet. The last verified version is kept.",
+    "missingFiles": [
+     "dayzOffline.GreenCounty/cfglimitsdefinition.xml"
+    ],
+    "detectedAt": "2026-12-22T14:58:21.179Z",
+    "sourceUrl": "https://github.com/davidou2a/GreenCountyFiles/tree/HEAD/dayzOffline.GreenCounty"
+   },
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "greencounty-cold": {
@@ -1836,10 +1982,20 @@
    "latestSeen": {
     "commit": "eb3d6e97f46c59c3ee07909eee7dd95089870b2b",
     "commitDate": "2026-10-23",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "workshopUpdated": "2026-11-21T15:01:53.000Z",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
-   "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "pending": {
+    "kind": "awaiting-files",
+    "workshopUpdated": "2026-11-21T15:01:53.000Z",
+    "detail": "The Green County (Cold Weather) Workshop item was updated 2026-11-21, after the mission files were last changed (2026-10-23). If the update changed the economy, the new files have not been published yet. The last verified version is kept.",
+    "missingFiles": [
+     "ColdWeather.GreenCounty/cfglimitsdefinition.xml"
+    ],
+    "detectedAt": "2026-12-22T14:58:21.179Z",
+    "sourceUrl": "https://github.com/davidou2a/GreenCountyFiles/tree/HEAD/ColdWeather.GreenCounty"
+   },
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "deadfall": {
@@ -1875,58 +2031,74 @@
    "latestSeen": {
     "commit": "6f3aa7c964bb1c56290a0c8a7b2c3ea6d39ef29e",
     "commitDate": "2025-07-06",
-    "checkedAt": "2026-12-21T19:00:00Z"
+    "workshopUpdated": "2025-07-06T13:27:00.000Z",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
    },
    "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "valning": {
    "status": "missing",
    "current": null,
-   "latestSeen": null,
+   "latestSeen": {
+    "workshopUpdated": "2020-11-26T18:27:24.000Z",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
+   },
    "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "zagoria": {
    "status": "missing",
    "current": null,
-   "latestSeen": null,
+   "latestSeen": {
+    "checkedAt": "2026-12-22T14:58:21.179Z"
+   },
    "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "melkart": {
    "status": "missing",
    "current": null,
-   "latestSeen": null,
+   "latestSeen": {
+    "workshopUpdated": "2024-04-03T13:12:08.000Z",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
+   },
    "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "stuartisland": {
    "status": "missing",
    "current": null,
-   "latestSeen": null,
+   "latestSeen": {
+    "workshopUpdated": "2020-04-27T17:29:19.000Z",
+    "checkedAt": "2026-12-22T14:58:21.179Z"
+   },
    "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "lux": {
    "status": "missing",
    "current": null,
-   "latestSeen": null,
+   "latestSeen": {
+    "checkedAt": "2026-12-22T14:58:21.179Z"
+   },
    "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   },
   "arland": {
    "status": "missing",
    "current": null,
-   "latestSeen": null,
+   "latestSeen": {
+    "checkedAt": "2026-12-22T14:58:21.179Z"
+   },
    "pending": null,
-   "lastChecked": "2026-12-21T19:00:00Z",
+   "lastChecked": "2026-12-22T14:58:21.179Z",
    "history": []
   }
  }
