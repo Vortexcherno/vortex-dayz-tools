@@ -2,6 +2,128 @@
  "schema": 1,
  "runs": [
   {
+   "at": "2026-12-25T14:45:17.834Z",
+   "trigger": "schedule",
+   "ok": true,
+   "checked": 36,
+   "updated": [],
+   "unchanged": [
+    "chernarusplus",
+    "enoch",
+    "sakhal",
+    "nasdara",
+    "namalsk",
+    "namalsk-hardcore",
+    "deerisle",
+    "banov",
+    "banov-frost",
+    "chiemsee",
+    "chiemsee-updated",
+    "rostow",
+    "esseker",
+    "takistanplus",
+    "swansisland",
+    "pripyat",
+    "iztek",
+    "alteria",
+    "yiprit",
+    "vela",
+    "nyheim",
+    "pnw",
+    "pnw-winter",
+    "bitterroot",
+    "anastara",
+    "arsteinen",
+    "arsteinen-snow",
+    "greencounty",
+    "greencounty-cold",
+    "deadfall"
+   ],
+   "failed": [],
+   "pending": [
+    {
+     "id": "banov",
+     "kind": "awaiting-files",
+     "detail": "The Banov Workshop item was updated 2026-12-14, after the mission files were last changed (2026-11-23). If the update changed the economy, the new files have not been published yet. The last verified version is kept."
+    },
+    {
+     "id": "banov-frost",
+     "kind": "awaiting-files",
+     "detail": "The Banov (Frost) Workshop item was updated 2026-12-14, after the mission files were last changed (2026-10-23). If the update changed the economy, the new files have not been published yet. The last verified version is kept."
+    },
+    {
+     "id": "chiemsee",
+     "kind": "awaiting-files",
+     "detail": "The Chiemsee Workshop item was updated 2024-12-24, after the mission files were last changed (2023-09-29). If the update changed the economy, the new files have not been published yet. The last verified version is kept."
+    },
+    {
+     "id": "esseker",
+     "kind": "awaiting-files",
+     "detail": "The Esseker Workshop item was updated 2021-07-20, after the mission files were last changed (2021-07-18). If the update changed the economy, the new files have not been published yet. The last verified version is kept."
+    },
+    {
+     "id": "iztek",
+     "kind": "awaiting-files",
+     "detail": "The Iztek Workshop item was updated 2026-10-31, after the mission files were last changed (2026-10-15). If the update changed the economy, the new files have not been published yet. The last verified version is kept."
+    },
+    {
+     "id": "alteria",
+     "kind": "awaiting-files",
+     "detail": "The Alteria Workshop item was updated 2026-10-29, after the mission files were last changed (2024-07-29). If the update changed the economy, the new files have not been published yet. The last verified version is kept."
+    },
+    {
+     "id": "yiprit",
+     "kind": "awaiting-files",
+     "detail": "The Yiprit Workshop item was updated 2026-10-17, after the mission files were last changed (2023-12-23). If the update changed the economy, the new files have not been published yet. The last verified version is kept."
+    },
+    {
+     "id": "vela",
+     "kind": "awaiting-files",
+     "detail": "The Vela Workshop item was updated 2024-09-05, after the mission files were last changed (2022-12-29). If the update changed the economy, the new files have not been published yet. The last verified version is kept."
+    },
+    {
+     "id": "nyheim",
+     "kind": "awaiting-files",
+     "detail": "The Nyheim Workshop item was updated 2026-11-06, after the mission files were last changed (2023-06-14). If the update changed the economy, the new files have not been published yet. The last verified version is kept."
+    },
+    {
+     "id": "pnw",
+     "kind": "awaiting-files",
+     "detail": "The PNW (Summer) Workshop item was updated 2026-10-25, after the mission files were last changed (2025-01-06). If the update changed the economy, the new files have not been published yet. The last verified version is kept."
+    },
+    {
+     "id": "pnw-winter",
+     "kind": "awaiting-files",
+     "detail": "The PNW (Winter) Workshop item was updated 2026-10-25, after the mission files were last changed (2025-01-06). If the update changed the economy, the new files have not been published yet. The last verified version is kept."
+    },
+    {
+     "id": "anastara",
+     "kind": "awaiting-files",
+     "detail": "The Anastara Workshop item was updated 2026-10-21, after the mission files were last changed (2026-10-17). If the update changed the economy, the new files have not been published yet. The last verified version is kept."
+    },
+    {
+     "id": "arsteinen-snow",
+     "kind": "awaiting-files",
+     "detail": "The Arsteinen (Snow) Workshop item was updated 2026-10-30, after the mission files were last changed (2026-04-09). If the update changed the economy, the new files have not been published yet. The last verified version is kept."
+    },
+    {
+     "id": "greencounty",
+     "kind": "awaiting-files",
+     "detail": "The Green County Workshop item was updated 2026-11-21, after the mission files were last changed (2026-10-23). If the update changed the economy, the new files have not been published yet. The last verified version is kept."
+    },
+    {
+     "id": "greencounty-cold",
+     "kind": "awaiting-files",
+     "detail": "The Green County (Cold Weather) Workshop item was updated 2026-11-21, after the mission files were last changed (2026-10-23). If the update changed the economy, the new files have not been published yet. The last verified version is kept."
+    }
+   ],
+   "discoveries": [
+    "The directory links asorrycanadian/dayzoffline.chiemsee for \"Chiemsee\", which is not a registered source. Review it before adding.",
+    "The directory links M4ketech/PripyatMissionFiles for \"PripyatGamma\", which is not a registered source. Review it before adding."
+   ],
+   "notes": []
+  },
+  {
    "at": "2026-12-24T14:49:15.035Z",
    "trigger": "schedule",
    "ok": true,
